@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SIGN-UP/LOGIN</title>
+    <link rel="shortcut icon" href="/assets/favicon" />
+    <link rel="stylesheet" href="/login-app/SRC/main.css" />
+  </head>
+  <body>
+    <div class="container">
+      <form id="LOGIN" class="FORM">
+        <h1 class="form_title">Login</h1>
+        <div class="form_massage form_massage_error">
+          incorrect usename/passward combination
+        </div>
+        <div class="form_input_group">
+          <input
+            type="text"
+            class="form_input"
+            autofocus
+            placeholder="Username or Email"
+          />
+          <div class="form_input-error-massage">this is an error massage</div>
+        </div>
+        <div class="form_input_group">
+          <input
+            type="password"
+            class="form_input"
+            autofocus
+            placeholder="Passward"
+          />
+          <div class="form_input-error-massage">this is an error massage</div>
+        </div>
+        <button class="form_button" type="submit">continue</button>
+        <p class="form_text">
+          <a href="#" class="form_link">Forget your passward</a>
+        </p>
+        <p class="form_text">
+          <a href="./#" class="form_link" id="linkcreateaccunt"
+            >Don't heve an accunt? create accunt</a
+          >
+        </p>
+      </form>
+    </div>
+  </body>
+  <script src="/login-app/SRC/main.js"></script>
+</html>
