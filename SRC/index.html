@@ -9,11 +9,9 @@
   </head>
   <body>
     <div class="container">
-      <form id="LOGIN" class="FORM">
+      <form id="LOGIN" class="FORM form_hidden">
         <h1 class="form_title">Login</h1>
-        <div class="form_massage form_massage_error">
-          incorrect usename/passward combination
-        </div>
+        <div class="form_massage form_massage_error"></div>
         <div class="form_input_group">
           <input
             type="text"
@@ -21,7 +19,7 @@
             autofocus
             placeholder="Username or Email"
           />
-          <div class="form_input-error-massage">this is an error massage</div>
+          <div class="form_input-error-massage"></div>
         </div>
         <div class="form_input_group">
           <input
@@ -30,15 +28,65 @@
             autofocus
             placeholder="Passward"
           />
-          <div class="form_input-error-massage">this is an error massage</div>
+          <div class="form_input-error-massage"></div>
         </div>
-        <button class="form_button" type="submit">continue</button>
+        <button class="form_button" type="submit">Continue</button>
         <p class="form_text">
           <a href="#" class="form_link">Forget your passward</a>
         </p>
         <p class="form_text">
           <a href="./#" class="form_link" id="linkcreateaccunt"
             >Don't heve an accunt? create accunt</a
+          >
+        </p>
+      </form>
+      <form id="createaccunt" class="FORM">
+        <h1 class="form_title">SIGN-UP</h1>
+        <div class="form_massage form_massage_error"></div>
+        <div class="form_input_group">
+          <input
+            type="text"
+            class="form_input"
+            id="signupUeserName"
+            autofocus
+            placeholder="Username"
+          />
+          <div class="form_input-error-massage"></div>
+        </div>
+        <div class="form_input_group">
+          <input
+            type="text"
+            class="form_input"
+            id="signupemailaddress"
+            autofocus
+            placeholder="Email Address"
+          />
+          <div class="form_input-error-massage"></div>
+        </div>
+        <div class="form_input_group">
+          <input
+            type="password"
+            class="form_input"
+            id="formPassword"
+            autofocus
+            placeholder="Password"
+          />
+          <div class="form_input-error-massage"></div>
+        </div>
+        <div class="form_input_group">
+          <input
+            type="password"
+            class="form_input"
+            id="formconfirmpassword"
+            autofocus
+            placeholder="Confirm passward"
+          />
+          <div class="form_input-error-massage"></div>
+        </div>
+        <button class="form_button" type="submit">Continue</button>
+        <p class="form_text">
+          <a href="./#" class="form_link" id="linklogin"
+            >Already have an auccnt? sign-in</a
           >
         </p>
       </form>
